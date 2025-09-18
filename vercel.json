@@ -1,0 +1,10 @@
+{
+  "buildCommand": "node prisma-generate.js && prisma generate && next build",
+  "installCommand": "npm install",
+  "framework": "nextjs",
+  "outputDirectory": ".next",
+  "env": {
+    "NEXTAUTH_URL": "${VERCEL_URL}",
+    "NEXTAUTH_URL_INTERNAL": "${VERCEL_URL}"
+  }
+}
